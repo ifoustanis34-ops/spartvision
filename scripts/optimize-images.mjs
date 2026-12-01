@@ -1,7 +1,7 @@
 /**
  * Prépare les ressources photographiques de SPART VISION pour le web.
  *
- * - Lit les originaux dans /image, /logo et /PDG (non modifiés).
+ * - Lit les originaux dans /image, /pro, /logo et /PDG (non modifiés).
  * - Applique l'orientation EXIF, redimensionne (sans déformation) et compresse.
  * - Écrit les fichiers optimisés dans src/assets (importés statiquement par
  *   Next.js : dimensions connues => aucun décalage de mise en page, placeholder flou).
@@ -11,7 +11,7 @@
  * et référencez-la dans src/data/gallery.ts.
  */
 import sharp from "sharp";
-import { existsSync, mkdirSync, readdirSync } from "node:fs";
+import { existsSync, mkdirSync, readdirSync, statSync } from "node:fs";
 import path from "node:path";
 
 const ROOT = process.cwd();
@@ -74,6 +74,42 @@ const PHOTOS = {
   "IMG_2603.JPG.jpeg": "evenement-mom-dad",
   "IMG_3728.JPG.jpeg": "anniversaire-5-ans",
   "IMG_8012.JPG.jpeg": "anniversaire-garcon",
+
+  // ——— Dossier /pro (ajout du 01/12/2026) ———
+  // Mariages
+  "pro/IMG_3150.JPG.jpeg": "mariage-traditionnel-couple-jardin",
+  "pro/IMG_4980.JPG.jpeg": "mariee-robe-tulle-piscine",
+  "pro/IMG_4986.JPG.jpeg": "mariee-robe-tulle-voiture",
+  "pro/IMG_4988.JPG.jpeg": "marie-preparatifs-fenetre",
+  "pro/IMG_5002.JPG.jpeg": "mariee-tenue-verte-traditionnelle",
+  "pro/IMG_5008.JPG.jpeg": "maries-baiser-traditionnel",
+  "pro/IMG_5013.JPG.jpeg": "maries-echange-alliances-traditionnel",
+  "pro/IMG_5041.JPG.jpeg": "maries-benediction-traditionnelle",
+  "pro/IMG_6720.JPG.jpeg": "demoiselles-honneur-coffrets",
+  "pro/IMG_6742.JPG.jpeg": "garcons-honneur-marie",
+  "pro/IMG_6754.JPG.jpeg": "garcons-honneur-groupe",
+  // Shooting
+  "pro/IMG_4308.JPG.jpeg": "couple-pagne-dore-tendresse",
+  "pro/IMG_4310.JPG.jpeg": "couple-pagne-dore-assis",
+  "pro/IMG_4313.JPG.jpeg": "couple-uniformes-blancs",
+  "pro/IMG_4348.JPG.jpeg": "couple-ndop-bleu-pied",
+  "pro/IMG_4349.JPG.jpeg": "couple-ndop-bleu-complicite",
+  "pro/IMG_4351.JPG.jpeg": "couple-ndop-bleu-assis",
+  "pro/IMG_4352.JPG.jpeg": "couple-ndop-bleu-enlaces",
+  "pro/IMG_8853.JPG.jpeg": "grossesse-couronne-doree",
+  // Événements
+  "pro/IMG_4360.JPG.jpeg": "evjf-decor-bride-to-be",
+  "pro/IMG_4453.JPG.jpeg": "evjf-groupe-peignoirs",
+  "pro/IMG_4459.JPG.jpeg": "evjf-groupe-lunettes",
+  "pro/IMG_4460.JPG.jpeg": "evjf-groupe-sourires",
+  "pro/IMG_4465.JPG.jpeg": "evjf-groupe-cadeaux",
+  "pro/IMG_4474.JPG.jpeg": "evjf-groupe-ballons",
+  // Beauté & mode
+  "pro/IMG_4079.JPG.jpeg": "mode-robe-noire-bouquet",
+  "pro/IMG_4087.JPG.jpeg": "mode-costume-blanc-chapeau",
+  "pro/IMG_4290.JPG.jpeg": "mode-tenue-orange",
+  // Portraits
+  "pro/IMG_3900.JPG.jpeg": "portrait-blazer-blanc",
 };
 
 function ensure(dir) {
@@ -83,12 +119,16 @@ function ensure(dir) {
 async function photos() {
   ensure(path.join(OUT, "photos"));
   for (const [src, slug] of Object.entries(PHOTOS)) {
-    const input = path.join(ROOT, "image", src);
+    // Clé « dossier/fichier » (ex. pro/IMG_1.jpeg) ou simple nom de fichier du dossier /image.
+    const rel = src.includes("/") ? src : `image/${src}`;
+    const input = path.join(ROOT, rel);
     if (!existsSync(input)) {
-      console.warn(`! introuvable : image/${src}`);
+      console.warn(`! introuvable : ${rel}`);
       continue;
     }
     const out = path.join(OUT, "photos", `${slug}.jpg`);
+    // Déjà à jour : on ne retraite pas (accélère l’ajout de nouvelles photos).
+    if (existsSync(out) && statSync(out).mtimeMs >= statSync(input).mtimeMs) continue;
     const info = await sharp(input)
       .rotate()
       .resize({ width: MAX, height: MAX, fit: "inside", withoutEnlargement: true })

@@ -55,6 +55,37 @@ import evenementMomDad from "@/assets/photos/evenement-mom-dad.jpg";
 import anniversaire5Ans from "@/assets/photos/anniversaire-5-ans.jpg";
 import anniversaireGarcon from "@/assets/photos/anniversaire-garcon.jpg";
 
+// Dossier /pro
+import mariageTraditionnelCoupleJardin from "@/assets/photos/mariage-traditionnel-couple-jardin.jpg";
+import marieeRobeTullePiscine from "@/assets/photos/mariee-robe-tulle-piscine.jpg";
+import marieeRobeTulleVoiture from "@/assets/photos/mariee-robe-tulle-voiture.jpg";
+import mariePreparatifsFenetre from "@/assets/photos/marie-preparatifs-fenetre.jpg";
+import marieeTenueVerteTraditionnelle from "@/assets/photos/mariee-tenue-verte-traditionnelle.jpg";
+import mariesBaiserTraditionnel from "@/assets/photos/maries-baiser-traditionnel.jpg";
+import mariesEchangeAlliancesTraditionnel from "@/assets/photos/maries-echange-alliances-traditionnel.jpg";
+import mariesBenedictionTraditionnelle from "@/assets/photos/maries-benediction-traditionnelle.jpg";
+import demoisellesHonneurCoffrets from "@/assets/photos/demoiselles-honneur-coffrets.jpg";
+import garconsHonneurMarie from "@/assets/photos/garcons-honneur-marie.jpg";
+import garconsHonneurGroupe from "@/assets/photos/garcons-honneur-groupe.jpg";
+import couplePagneDoreTendresse from "@/assets/photos/couple-pagne-dore-tendresse.jpg";
+import couplePagneDoreAssis from "@/assets/photos/couple-pagne-dore-assis.jpg";
+import coupleUniformesBlancs from "@/assets/photos/couple-uniformes-blancs.jpg";
+import coupleNdopBleuPied from "@/assets/photos/couple-ndop-bleu-pied.jpg";
+import coupleNdopBleuComplicite from "@/assets/photos/couple-ndop-bleu-complicite.jpg";
+import coupleNdopBleuAssis from "@/assets/photos/couple-ndop-bleu-assis.jpg";
+import coupleNdopBleuEnlaces from "@/assets/photos/couple-ndop-bleu-enlaces.jpg";
+import grossesseCouronneDoree from "@/assets/photos/grossesse-couronne-doree.jpg";
+import evjfDecorBrideToBe from "@/assets/photos/evjf-decor-bride-to-be.jpg";
+import evjfGroupePeignoirs from "@/assets/photos/evjf-groupe-peignoirs.jpg";
+import evjfGroupeLunettes from "@/assets/photos/evjf-groupe-lunettes.jpg";
+import evjfGroupeSourires from "@/assets/photos/evjf-groupe-sourires.jpg";
+import evjfGroupeCadeaux from "@/assets/photos/evjf-groupe-cadeaux.jpg";
+import evjfGroupeBallons from "@/assets/photos/evjf-groupe-ballons.jpg";
+import modeRobeNoireBouquet from "@/assets/photos/mode-robe-noire-bouquet.jpg";
+import modeCostumeBlancChapeau from "@/assets/photos/mode-costume-blanc-chapeau.jpg";
+import modeTenueOrange from "@/assets/photos/mode-tenue-orange.jpg";
+import portraitBlazerBlanc from "@/assets/photos/portrait-blazer-blanc.jpg";
+
 export const categoryLabels: Record<GalleryCategory, string> = {
   mariages: "Mariages",
   portraits: "Portraits",
@@ -128,39 +159,98 @@ export const photos = {
   evenementMomDad: p("evenement-mom-dad", evenementMomDad, "evenements", "Futurs parents en casquettes « Mom » et « Dad »", "50% 30%"),
   anniversaire5Ans: p("anniversaire-5-ans", anniversaire5Ans, "evenements", "Anniversaire des 5 ans : décor rose, ballons et gâteau", "60% 40%"),
   anniversaireGarcon: p("anniversaire-garcon", anniversaireGarcon, "evenements", "Shooting d’anniversaire d’un petit garçon, ballons et oursons", "45% 40%"),
+  // Dossier /pro
+  mariageTraditionnelCoupleJardin: p("mariage-traditionnel-couple-jardin", mariageTraditionnelCoupleJardin, "mariages", "Couple en tenues traditionnelles assorties lors d’un mariage en plein air", "50% 35%"),
+  marieeRobeTullePiscine: p("mariee-robe-tulle-piscine", marieeRobeTullePiscine, "mariages", "La mariée en robe de tulle blanche au bord de la piscine", "50% 35%"),
+  marieeRobeTulleVoiture: p("mariee-robe-tulle-voiture", marieeRobeTulleVoiture, "mariages", "La mariée en robe de tulle devant la voiture nuptiale fleurie", "45% 35%"),
+  mariePreparatifsFenetre: p("marie-preparatifs-fenetre", mariePreparatifsFenetre, "mariages", "Le marié en tenue traditionnelle, préparatifs à la lumière de la fenêtre", "35% 40%"),
+  marieeTenueVerteTraditionnelle: p("mariee-tenue-verte-traditionnelle", marieeTenueVerteTraditionnelle, "mariages", "La mariée en robe traditionnelle verte et pagne kente, instant d’émotion", "50% 25%"),
+  mariesBaiserTraditionnel: p("maries-baiser-traditionnel", mariesBaiserTraditionnel, "mariages", "Baiser des mariés lors d’un mariage traditionnel", "50% 40%"),
+  mariesEchangeAlliancesTraditionnel: p("maries-echange-alliances-traditionnel", mariesEchangeAlliancesTraditionnel, "mariages", "Échange des alliances lors d’un mariage traditionnel", "50% 45%"),
+  mariesBenedictionTraditionnelle: p("maries-benediction-traditionnelle", mariesBenedictionTraditionnelle, "mariages", "Les mariés et leurs proches unissent leurs mains pendant la cérémonie traditionnelle", "55% 45%"),
+  demoisellesHonneurCoffrets: p("demoiselles-honneur-coffrets", demoisellesHonneurCoffrets, "mariages", "Demoiselles d’honneur en peignoirs de satin colorés avec leurs coffrets cadeaux", "50% 40%"),
+  garconsHonneurMarie: p("garcons-honneur-marie", garconsHonneurMarie, "mariages", "Le marié et ses garçons d’honneur en vestes brodées dorées", "45% 35%"),
+  garconsHonneurGroupe: p("garcons-honneur-groupe", garconsHonneurGroupe, "mariages", "Photo de groupe du marié et de ses garçons d’honneur", "50% 45%"),
+  couplePagneDoreTendresse: p("couple-pagne-dore-tendresse", couplePagneDoreTendresse, "shooting", "Séance couple : tendresse en tenues traditionnelles et foulard doré", "50% 35%"),
+  couplePagneDoreAssis: p("couple-pagne-dore-assis", couplePagneDoreAssis, "shooting", "Séance couple en studio sur fond vert, tenues traditionnelles et voile doré", "50% 30%"),
+  coupleUniformesBlancs: p("couple-uniformes-blancs", coupleUniformesBlancs, "shooting", "Couple en uniformes blancs d’officiers, portrait en studio", "50% 30%"),
+  coupleNdopBleuPied: p("couple-ndop-bleu-pied", coupleNdopBleuPied, "shooting", "Couple en tenues traditionnelles Ndop, portrait en pied sur fond bleu", "50% 35%"),
+  coupleNdopBleuComplicite: p("couple-ndop-bleu-complicite", coupleNdopBleuComplicite, "shooting", "Complicité d’un couple en tenues Ndop sur fond bleu", "50% 30%"),
+  coupleNdopBleuAssis: p("couple-ndop-bleu-assis", coupleNdopBleuAssis, "shooting", "Couple en tenues Ndop, pose assise en studio sur fond bleu", "50% 35%"),
+  coupleNdopBleuEnlaces: p("couple-ndop-bleu-enlaces", coupleNdopBleuEnlaces, "shooting", "Couple enlacé en tenues Ndop sur fond bleu", "50% 30%"),
+  grossesseCouronneDoree: p("grossesse-couronne-doree", grossesseCouronneDoree, "shooting", "Shooting grossesse en studio, couronne dorée et tenue noire", "50% 35%"),
+  evjfDecorBrideToBe: p("evjf-decor-bride-to-be", evjfDecorBrideToBe, "evenements", "Décor « Bride to be » préparé pour un enterrement de vie de jeune fille", "50% 40%"),
+  evjfGroupePeignoirs: p("evjf-groupe-peignoirs", evjfGroupePeignoirs, "evenements", "Enterrement de vie de jeune fille : la future mariée et ses amies en peignoirs", "50% 45%"),
+  evjfGroupeLunettes: p("evjf-groupe-lunettes", evjfGroupeLunettes, "evenements", "Enterrement de vie de jeune fille : photo de groupe avec lunettes", "50% 45%"),
+  evjfGroupeSourires: p("evjf-groupe-sourires", evjfGroupeSourires, "evenements", "Enterrement de vie de jeune fille : éclats de rire entre amies", "50% 45%"),
+  evjfGroupeCadeaux: p("evjf-groupe-cadeaux", evjfGroupeCadeaux, "evenements", "Enterrement de vie de jeune fille : la future mariée et ses amies avec leurs sacs cadeaux", "50% 45%"),
+  evjfGroupeBallons: p("evjf-groupe-ballons", evjfGroupeBallons, "evenements", "Enterrement de vie de jeune fille : photo de groupe sous les ballons", "50% 45%"),
+  modeRobeNoireBouquet: p("mode-robe-noire-bouquet", modeRobeNoireBouquet, "beaute", "Shooting mode en studio : robe noire, lunettes et bouquet de roses rouges", "45% 35%"),
+  modeCostumeBlancChapeau: p("mode-costume-blanc-chapeau", modeCostumeBlancChapeau, "beaute", "Shooting mode en studio : tailleur blanc, chapeau noir et canne", "50% 30%"),
+  modeTenueOrange: p("mode-tenue-orange", modeTenueOrange, "beaute", "Shooting mode : tenue orange et décor de plantes tropicales", "50% 30%"),
+  portraitBlazerBlanc: p("portrait-blazer-blanc", portraitBlazerBlanc, "portraits", "Portrait en studio, blazer blanc et escarpins noirs", "50% 35%"),
 } satisfies Record<string, Photo>;
 
 /** Ordre d’affichage de la galerie : catégories entremêlées pour un rythme visuel. */
 export const gallery: Photo[] = [
   photos.grossesseDrapeBleu,
+  photos.coupleNdopBleuPied,
   photos.mariesFontaine,
+  photos.modeCostumeBlancChapeau,
   photos.beauteClairObscur,
+  photos.mariesBaiserTraditionnel,
   photos.coupleRougeBlanc,
+  photos.grossesseCouronneDoree,
   photos.preparatifsMarieeEntouree,
+  photos.marieeRobeTulleVoiture,
   photos.portraitTenueRouge,
+  photos.coupleUniformesBlancs,
   photos.anniversaire5Ans,
+  photos.modeTenueOrange,
   photos.mariesBaiser,
+  photos.evjfGroupePeignoirs,
   photos.portraitProStudio,
+  photos.couplePagneDoreAssis,
   photos.grossesseVoileNoir,
+  photos.marieeTenueVerteTraditionnelle,
   photos.mariageAlliances,
+  photos.portraitBlazerBlanc,
   photos.portraitNoirEtBlanc,
+  photos.garconsHonneurMarie,
   photos.beauteMaquillageMariee,
+  photos.mariageTraditionnelCoupleJardin,
   photos.mariesAlleeCeremonie,
+  photos.modeRobeNoireBouquet,
   photos.coupleBougies,
+  photos.coupleNdopBleuComplicite,
   photos.anniversaireGlamour,
+  photos.mariesEchangeAlliancesTraditionnel,
   photos.marieeVoitureBouquet,
+  photos.demoisellesHonneurCoffrets,
   photos.grossesseDrapeBronze,
+  photos.mariePreparatifsFenetre,
   photos.matineeMarieeBallons,
+  photos.couplePagneDoreTendresse,
   photos.portraitProFauteuil,
+  photos.marieeRobeTullePiscine,
   photos.beauteRegard,
+  photos.evjfDecorBrideToBe,
   photos.mariageCivilSortie,
+  photos.coupleNdopBleuAssis,
   photos.coupleFleursRouges,
+  photos.mariesBenedictionTraditionnelle,
   photos.anniversaireGarcon,
+  photos.garconsHonneurGroupe,
   photos.grossesseRose,
+  photos.evjfGroupeLunettes,
   photos.mariesAllianceJardin,
+  photos.coupleNdopBleuEnlaces,
   photos.portraitRobeDentelle,
+  photos.evjfGroupeCadeaux,
   photos.marieeDanseSoiree,
+  photos.evjfGroupeSourires,
   photos.coupleDentelle,
+  photos.evjfGroupeBallons,
   photos.beauteMaquillageSourire,
   photos.marieeDemoisellesHonneur,
   photos.grossesseCouple,

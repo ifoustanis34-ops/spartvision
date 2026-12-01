@@ -9,5 +9,6 @@ next-env.d.ts
 # Photos originales haute définition (353 Mo) : non versionnées.
 # Le site utilise les copies optimisées de src/assets (générées par `npm run images`).
 /image/
+/pro/
 /PDG/
 /spart/
