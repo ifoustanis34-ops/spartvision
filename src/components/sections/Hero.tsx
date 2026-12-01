@@ -165,13 +165,13 @@ export function Hero() {
       <div data-intro="meta" className="invisible absolute inset-x-0 bottom-0 z-10">
         <div className="container-x flex items-end justify-between pb-7 sm:pb-9">
           <div className="flex items-center gap-4">
-            <p className="eyebrow text-paper/60 sm:min-w-[9.5rem]" aria-live="polite">
+            <p className="eyebrow text-paper/60 lg:min-w-[9.5rem]" aria-live="polite">
               <span className="text-paper">{pad(current + 1)}</span>
               <span className="mx-2 text-paper/30">/</span>
               {pad(heroSlides.length)}
-              <span className="ml-3 hidden text-paper/50 sm:inline">{slide.label}</span>
+              <span className="ml-3 hidden text-paper/50 lg:inline">{slide.label}</span>
             </p>
-            <div className="flex gap-1 sm:gap-1.5">
+            <div className="flex gap-0.5 sm:gap-1 lg:gap-1.5">
               {heroSlides.map((s, i) => (
                 <button
                   key={s.photo.id}
@@ -182,7 +182,7 @@ export function Hero() {
                   }}
                   aria-label={`Afficher la photo ${i + 1} : ${s.label}`}
                   aria-current={i === current}
-                  className="group relative flex h-8 w-3 items-center sm:w-7"
+                  className="group relative flex h-8 w-1.5 items-center xs:w-2 sm:w-3 lg:w-6"
                 >
                   <span className="relative block h-[2px] w-full overflow-hidden bg-paper/25">
                     <span

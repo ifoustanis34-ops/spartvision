@@ -105,6 +105,13 @@ import futureMarieeRosesJaunesBouquet from "@/assets/photos/future-mariee-roses-
 import futureMarieeRosesJaunesSourire from "@/assets/photos/future-mariee-roses-jaunes-sourire.jpg";
 import futureMarieeRobeBlanchePied from "@/assets/photos/future-mariee-robe-blanche-pied.jpg";
 import futureMarieeCouloir from "@/assets/photos/future-mariee-couloir.jpg";
+import matineeMarieeMontageDuo from "@/assets/photos/matinee-mariee-montage-duo.jpg";
+import matineeMarieeMontageAmies from "@/assets/photos/matinee-mariee-montage-amies.jpg";
+import matineeMarieeMontagePortraits from "@/assets/photos/matinee-mariee-montage-portraits.jpg";
+import matineeMarieeMontageRires from "@/assets/photos/matinee-mariee-montage-rires.jpg";
+import matineeMarieeMontageMosaique from "@/assets/photos/matinee-mariee-montage-mosaique.jpg";
+import futureMarieeBouquetMurFleurs from "@/assets/photos/future-mariee-bouquet-mur-fleurs.jpg";
+import futureMarieeCouloirPose from "@/assets/photos/future-mariee-couloir-pose.jpg";
 
 export const categoryLabels: Record<GalleryCategory, string> = {
   mariages: "Mariages",
@@ -227,6 +234,13 @@ export const photos = {
   futureMarieeRosesJaunesSourire: p("future-mariee-roses-jaunes-sourire", futureMarieeRosesJaunesSourire, "evenements", "Future mariée souriante en robe blanche devant un mur de roses jaunes et blanches", "50% 12%"),
   futureMarieeRobeBlanchePied: p("future-mariee-robe-blanche-pied", futureMarieeRobeBlanchePied, "evenements", "Future mariée en robe blanche courte, portrait en pied devant un mur de fleurs", "50% 14%"),
   futureMarieeCouloir: p("future-mariee-couloir", futureMarieeCouloir, "evenements", "Future mariée en robe blanche dans un couloir blanc fleuri", "50% 22%"),
+  matineeMarieeMontageDuo: p("matinee-mariee-montage-duo", matineeMarieeMontageDuo, "mariages", "Montage : la future mariée et ses amies en peignoirs de satin", "50% 50%"),
+  matineeMarieeMontageAmies: p("matinee-mariee-montage-amies", matineeMarieeMontageAmies, "mariages", "Montage : complicité entre la future mariée et ses amies", "50% 45%"),
+  matineeMarieeMontagePortraits: p("matinee-mariee-montage-portraits", matineeMarieeMontagePortraits, "mariages", "Montage : portraits souriants de la future mariée et de ses amies", "50% 40%"),
+  matineeMarieeMontageRires: p("matinee-mariee-montage-rires", matineeMarieeMontageRires, "mariages", "Montage : éclats de rire de la future mariée et de ses amies", "50% 45%"),
+  matineeMarieeMontageMosaique: p("matinee-mariee-montage-mosaique", matineeMarieeMontageMosaique, "mariages", "Montage en mosaïque de la matinée de la future mariée", "50% 45%"),
+  futureMarieeBouquetMurFleurs: p("future-mariee-bouquet-mur-fleurs", futureMarieeBouquetMurFleurs, "evenements", "Future mariée masquée tenant un grand bouquet devant un mur de roses", "50% 10%"),
+  futureMarieeCouloirPose: p("future-mariee-couloir-pose", futureMarieeCouloirPose, "evenements", "Future mariée posant dans un couloir blanc fleuri", "50% 22%"),
 } satisfies Record<string, Photo>;
 
 /** Ordre d’affichage de la galerie : catégories entremêlées pour un rythme visuel. */
@@ -330,12 +344,19 @@ export const heroSlides: { photo: Photo; label: string }[] = [
   { photo: photos.coupleRougeBlanc, label: "Séance couple" },
   { photo: photos.matineeMarieeAmiesLit, label: "Matinée de la mariée" },
   { photo: photos.grossesseDrapeBleu, label: "Shooting grossesse" },
+  { photo: photos.matineeMarieeMontageDuo, label: "Matinée entre amies" },
   { photo: photos.futureMarieeBouquetMasque, label: "Future mariée" },
+  { photo: photos.matineeMarieeMontageAmies, label: "Complicité" },
   { photo: photos.mariesFontaine, label: "Mariage" },
+  { photo: photos.matineeMarieeMontagePortraits, label: "Sourires" },
   { photo: photos.futureMarieeRosesJaunesBouquet, label: "Bride to be" },
+  { photo: photos.matineeMarieeMontageRires, label: "Éclats de rire" },
   { photo: photos.mariesAlleeCeremonie, label: "Cérémonie" },
+  { photo: photos.matineeMarieeMontageMosaique, label: "Souvenirs" },
   { photo: photos.futureMarieeRosesJaunesSourire, label: "Shooting future mariée" },
+  { photo: photos.futureMarieeBouquetMurFleurs, label: "Bouquet de roses" },
   { photo: photos.beauteClairObscur, label: "Portrait artistique" },
+  { photo: photos.futureMarieeCouloirPose, label: "Élégance" },
   { photo: photos.futureMarieeRobeBlanchePied, label: "Portrait en pied" },
   { photo: photos.matineeMarieePanorama, label: "Matinée de la mariée" },
   { photo: photos.futureMarieeCouloir, label: "Mise en scène" },

@@ -124,13 +124,20 @@ const PHOTOS = {
   "jeu/IMG_4477.JPG.jpeg": "evjf-groupe-canape",
 
   // ——— Dossier /roi (ajout du 01/12/2026) : diaporama de l’accueil ———
-  // Non retenues : montages 5041-5045, quasi-doublons 5048 et 5054, copies « (1) ».
+  // Copies « (1) » identiques ignorées.
   "roi/IMG_5040.PNG": "matinee-mariee-amies-lit",
   "roi/IMG_5047.PNG": "future-mariee-bouquet-masque",
   "roi/IMG_5049.PNG": "future-mariee-roses-jaunes-bouquet",
   "roi/IMG_5050.PNG": "future-mariee-roses-jaunes-sourire",
   "roi/IMG_5051.PNG": "future-mariee-robe-blanche-pied",
   "roi/IMG_5053.PNG": "future-mariee-couloir",
+  "roi/IMG_5041.PNG": "matinee-mariee-montage-duo",
+  "roi/IMG_5042.PNG": "matinee-mariee-montage-amies",
+  "roi/IMG_5043.PNG": "matinee-mariee-montage-portraits",
+  "roi/IMG_5044.PNG": "matinee-mariee-montage-rires",
+  "roi/IMG_5045.PNG": "matinee-mariee-montage-mosaique",
+  "roi/IMG_5048.PNG": "future-mariee-bouquet-mur-fleurs",
+  "roi/IMG_5054.PNG": "future-mariee-couloir-pose",
 };
 
 function ensure(dir) {
