@@ -1,0 +1,13 @@
+node_modules
+.next
+out
+.env*.local
+.env
+next-env.d.ts
+*.tsbuildinfo
+
+# Photos originales haute définition (353 Mo) : non versionnées.
+# Le site utilise les copies optimisées de src/assets (générées par `npm run images`).
+/image/
+/PDG/
+/spart/

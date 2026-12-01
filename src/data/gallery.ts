@@ -1,0 +1,214 @@
+import type { GalleryCategory, Photo } from "@/types";
+
+// Mariages
+import mariageAlliances from "@/assets/photos/mariage-alliances.jpg";
+import mariageCivilSortie from "@/assets/photos/mariage-civil-sortie.jpg";
+import marieeVoitureSourire from "@/assets/photos/mariee-voiture-sourire.jpg";
+import marieeVoitureBouquet from "@/assets/photos/mariee-voiture-bouquet.jpg";
+import marieeCortegeTraditionnel from "@/assets/photos/mariee-cortege-traditionnel.jpg";
+import mariesFontaine from "@/assets/photos/maries-fontaine.jpg";
+import mariesAllianceJardin from "@/assets/photos/maries-alliance-jardin.jpg";
+import mariesCeremonieJoie from "@/assets/photos/maries-ceremonie-joie.jpg";
+import mariesBaiser from "@/assets/photos/maries-baiser.jpg";
+import marieeDemoisellesHonneur from "@/assets/photos/mariee-demoiselles-honneur.jpg";
+import mariesAlleeCeremonie from "@/assets/photos/maries-allee-ceremonie.jpg";
+import mariesMairie from "@/assets/photos/maries-mairie.jpg";
+import marieeOmbrelle from "@/assets/photos/mariee-ombrelle.jpg";
+import marieeDanseSoiree from "@/assets/photos/mariee-danse-soiree.jpg";
+import marieeCoffret from "@/assets/photos/mariee-coffret.jpg";
+import preparatifsMarieeAmies from "@/assets/photos/preparatifs-mariee-amies.jpg";
+import preparatifsDemoisellesSatin from "@/assets/photos/preparatifs-demoiselles-satin.jpg";
+import preparatifsMarieeEntouree from "@/assets/photos/preparatifs-mariee-entouree.jpg";
+import matineeMarieeLunettes from "@/assets/photos/matinee-mariee-lunettes.jpg";
+import matineeMarieeBallons from "@/assets/photos/matinee-mariee-ballons.jpg";
+import matineeMarieePanorama from "@/assets/photos/matinee-mariee-panorama.jpg";
+import matineeMarieeJournal from "@/assets/photos/matinee-mariee-journal.jpg";
+import marieeCortegeBlanc from "@/assets/photos/mariee-cortege-blanc.jpg";
+// Beauté
+import beauteMaquillageMariee from "@/assets/photos/beaute-maquillage-mariee.jpg";
+import beauteMaquillageSourire from "@/assets/photos/beaute-maquillage-sourire.jpg";
+import beauteRegard from "@/assets/photos/beaute-regard.jpg";
+import beauteClairObscur from "@/assets/photos/beaute-clair-obscur.jpg";
+// Portraits
+import portraitTenueRouge from "@/assets/photos/portrait-tenue-rouge.jpg";
+import portraitRobeDentelle from "@/assets/photos/portrait-robe-dentelle.jpg";
+import portraitNoirEtBlanc from "@/assets/photos/portrait-noir-et-blanc.jpg";
+// Photographie professionnelle
+import portraitProFauteuil from "@/assets/photos/portrait-pro-fauteuil.jpg";
+import portraitProStudio from "@/assets/photos/portrait-pro-studio.jpg";
+// Shooting
+import grossesseChapeau from "@/assets/photos/grossesse-chapeau.jpg";
+import grossesseStudio from "@/assets/photos/grossesse-studio.jpg";
+import grossesseVoileNoir from "@/assets/photos/grossesse-voile-noir.jpg";
+import grossesseDrapeBleu from "@/assets/photos/grossesse-drape-bleu.jpg";
+import grossesseRose from "@/assets/photos/grossesse-rose.jpg";
+import grossesseCouple from "@/assets/photos/grossesse-couple.jpg";
+import grossesseDrapeBronze from "@/assets/photos/grossesse-drape-bronze.jpg";
+import coupleDentelle from "@/assets/photos/couple-dentelle.jpg";
+import coupleOursRouge from "@/assets/photos/couple-ours-rouge.jpg";
+import coupleBougies from "@/assets/photos/couple-bougies.jpg";
+import coupleRougeBlanc from "@/assets/photos/couple-rouge-blanc.jpg";
+import coupleFleursRouges from "@/assets/photos/couple-fleurs-rouges.jpg";
+// Événements
+import anniversaireGlamour from "@/assets/photos/anniversaire-glamour.jpg";
+import evenementMomDad from "@/assets/photos/evenement-mom-dad.jpg";
+import anniversaire5Ans from "@/assets/photos/anniversaire-5-ans.jpg";
+import anniversaireGarcon from "@/assets/photos/anniversaire-garcon.jpg";
+
+export const categoryLabels: Record<GalleryCategory, string> = {
+  mariages: "Mariages",
+  portraits: "Portraits",
+  shooting: "Shooting",
+  evenements: "Événements",
+  beaute: "Beauté",
+  professionnelle: "Photographie professionnelle",
+};
+
+const p = (
+  id: string,
+  src: Photo["src"],
+  category: GalleryCategory,
+  alt: string,
+  focus?: string,
+): Photo => ({ id, src, category, alt, focus });
+
+/** Index de toutes les photographies, par identifiant. */
+export const photos = {
+  // Mariages
+  mariageAlliances: p("mariage-alliances", mariageAlliances, "mariages", "Échange des alliances lors d’un mariage photographié par SPART VISION à Douala", "50% 40%"),
+  mariageCivilSortie: p("mariage-civil-sortie", mariageCivilSortie, "mariages", "Jeunes mariés brandissant leur acte de mariage sous une pluie de confettis", "50% 30%"),
+  marieeVoitureSourire: p("mariee-voiture-sourire", marieeVoitureSourire, "mariages", "Mariée souriante à bord de la voiture nuptiale, bouquet de roses blanches"),
+  marieeVoitureBouquet: p("mariee-voiture-bouquet", marieeVoitureBouquet, "mariages", "Portrait de la mariée dans la voiture, robe perlée et bouquet blanc", "60% 40%"),
+  marieeCortegeTraditionnel: p("mariee-cortege-traditionnel", marieeCortegeTraditionnel, "mariages", "Arrivée de la mariée accompagnée d’un cortège en tenues traditionnelles"),
+  mariesFontaine: p("maries-fontaine", mariesFontaine, "mariages", "Les mariés devant une fontaine, longue traîne et voile de la mariée", "50% 55%"),
+  mariesAllianceJardin: p("maries-alliance-jardin", mariesAllianceJardin, "mariages", "La mariée dévoile son alliance aux côtés de son époux dans un jardin", "50% 35%"),
+  mariesCeremonieJoie: p("maries-ceremonie-joie", mariesCeremonieJoie, "mariages", "Éclat de joie des mariés pendant la cérémonie en plein air", "50% 30%"),
+  mariesBaiser: p("maries-baiser", mariesBaiser, "mariages", "Baiser des mariés entourés de leurs invités", "55% 30%"),
+  marieeDemoisellesHonneur: p("mariee-demoiselles-honneur", marieeDemoisellesHonneur, "mariages", "La mariée entourée de ses demoiselles d’honneur en robes lilas", "50% 35%"),
+  mariesAlleeCeremonie: p("maries-allee-ceremonie", mariesAlleeCeremonie, "mariages", "Entrée des mariés dans l’allée fleurie de la cérémonie", "50% 40%"),
+  mariesMairie: p("maries-mairie", mariesMairie, "mariages", "Couple de mariés posant devant la mairie après le mariage civil", "50% 45%"),
+  marieeOmbrelle: p("mariee-ombrelle", marieeOmbrelle, "mariages", "Mariée en robe de princesse avec ombrelle, au bord de l’eau", "50% 40%"),
+  marieeDanseSoiree: p("mariee-danse-soiree", marieeDanseSoiree, "mariages", "La mariée danse lors de la soirée de réception", "50% 45%"),
+  marieeCoffret: p("mariee-coffret", marieeCoffret, "mariages", "La mariée reçoit un coffret cadeau le matin du mariage", "40% 50%"),
+  preparatifsMarieeAmies: p("preparatifs-mariee-amies", preparatifsMarieeAmies, "mariages", "Préparatifs de la mariée entourée de ses amies en pyjamas de satin blanc", "50% 30%"),
+  preparatifsDemoisellesSatin: p("preparatifs-demoiselles-satin", preparatifsDemoisellesSatin, "mariages", "Complicité entre la mariée et ses demoiselles d’honneur en peignoirs de satin", "50% 35%"),
+  preparatifsMarieeEntouree: p("preparatifs-mariee-entouree", preparatifsMarieeEntouree, "mariages", "La mariée en peignoir blanc entourée de ses demoiselles en satin terracotta", "50% 30%"),
+  matineeMarieeLunettes: p("matinee-mariee-lunettes", matineeMarieeLunettes, "mariages", "Matinée de la mariée : robe de tulle, lunettes et ballons festifs", "50% 30%"),
+  matineeMarieeBallons: p("matinee-mariee-ballons", matineeMarieeBallons, "mariages", "La mariée en robe de tulle sous un plafond de ballons, entourée de ses amies", "50% 40%"),
+  matineeMarieePanorama: p("matinee-mariee-panorama", matineeMarieePanorama, "mariages", "Vue d’ensemble de la matinée de la mariée et de ses demoiselles d’honneur"),
+  matineeMarieeJournal: p("matinee-mariee-journal", matineeMarieeJournal, "mariages", "Demoiselles d’honneur lisant un journal personnalisé autour de la mariée", "50% 40%"),
+  marieeCortegeBlanc: p("mariee-cortege-blanc", marieeCortegeBlanc, "mariages", "La mariée et son cortège en peignoirs blancs parmi les ballons", "50% 35%"),
+  // Beauté
+  beauteMaquillageMariee: p("beaute-maquillage-mariee", beauteMaquillageMariee, "beaute", "Mise en beauté de la mariée : maquillage et coiffe en dentelle", "45% 35%"),
+  beauteMaquillageSourire: p("beaute-maquillage-sourire", beauteMaquillageSourire, "beaute", "Séance maquillage, sourire radieux en gros plan"),
+  beauteRegard: p("beaute-regard", beauteRegard, "beaute", "Portrait beauté au regard intense sur fond sombre", "50% 30%"),
+  beauteClairObscur: p("beaute-clair-obscur", beauteClairObscur, "beaute", "Portrait artistique en clair-obscur à la lueur d’une allumette", "50% 30%"),
+  // Portraits
+  portraitTenueRouge: p("portrait-tenue-rouge", portraitTenueRouge, "portraits", "Portrait en pied, tenue traditionnelle rouge et dorée", "50% 25%"),
+  portraitRobeDentelle: p("portrait-robe-dentelle", portraitRobeDentelle, "portraits", "Portrait d’une jeune femme en robe de dentelle blanche", "50% 30%"),
+  portraitNoirEtBlanc: p("portrait-noir-et-blanc", portraitNoirEtBlanc, "portraits", "Portrait artistique en noir et blanc, robe de dentelle et voilette", "50% 30%"),
+  // Photographie professionnelle
+  portraitProFauteuil: p("portrait-pro-fauteuil", portraitProFauteuil, "professionnelle", "Portrait professionnel en studio, tenue rouge et lunettes", "50% 30%"),
+  portraitProStudio: p("portrait-pro-studio", portraitProStudio, "professionnelle", "Portrait professionnel en studio, blazer noir et lunettes de soleil", "50% 30%"),
+  // Shooting
+  grossesseChapeau: p("grossesse-chapeau", grossesseChapeau, "shooting", "Shooting grossesse en studio, chapeau de paille et tenue en crochet", "50% 30%"),
+  grossesseStudio: p("grossesse-studio", grossesseStudio, "shooting", "Séance photo de grossesse en studio sur fond vert olive", "50% 35%"),
+  grossesseVoileNoir: p("grossesse-voile-noir", grossesseVoileNoir, "shooting", "Shooting maternité artistique, voile à franges noires", "50% 35%"),
+  grossesseDrapeBleu: p("grossesse-drape-bleu", grossesseDrapeBleu, "shooting", "Shooting grossesse dans un drapé de soie bleue spectaculaire", "45% 55%"),
+  grossesseRose: p("grossesse-rose", grossesseRose, "shooting", "Future maman en robe rose entre deux lettres M fleuries", "50% 55%"),
+  grossesseCouple: p("grossesse-couple", grossesseCouple, "shooting", "Futurs parents enlacés lors d’un shooting maternité sur fond noir", "50% 40%"),
+  grossesseDrapeBronze: p("grossesse-drape-bronze", grossesseDrapeBronze, "shooting", "Shooting grossesse artistique avec drapé bronze en mouvement", "50% 40%"),
+  coupleDentelle: p("couple-dentelle", coupleDentelle, "shooting", "Séance couple : étreinte tendre, robe de dentelle blanche", "50% 30%"),
+  coupleOursRouge: p("couple-ours-rouge", coupleOursRouge, "shooting", "Shooting thème rouge avec ours en peluche géant et ballons", "45% 30%"),
+  coupleBougies: p("couple-bougies", coupleBougies, "shooting", "Séance couple à la lueur des bougies, ambiance rouge et intime", "50% 40%"),
+  coupleRougeBlanc: p("couple-rouge-blanc", coupleRougeBlanc, "shooting", "Séance couple élégante, robe rouge et costume blanc", "50% 30%"),
+  coupleFleursRouges: p("couple-fleurs-rouges", coupleFleursRouges, "shooting", "Couple complice devant un décor de roses rouges", "50% 35%"),
+  // Événements
+  anniversaireGlamour: p("anniversaire-glamour", anniversaireGlamour, "evenements", "Shooting d’anniversaire glamour en robe noire avec gâteau", "50% 40%"),
+  evenementMomDad: p("evenement-mom-dad", evenementMomDad, "evenements", "Futurs parents en casquettes « Mom » et « Dad »", "50% 30%"),
+  anniversaire5Ans: p("anniversaire-5-ans", anniversaire5Ans, "evenements", "Anniversaire des 5 ans : décor rose, ballons et gâteau", "60% 40%"),
+  anniversaireGarcon: p("anniversaire-garcon", anniversaireGarcon, "evenements", "Shooting d’anniversaire d’un petit garçon, ballons et oursons", "45% 40%"),
+} satisfies Record<string, Photo>;
+
+/** Ordre d’affichage de la galerie : catégories entremêlées pour un rythme visuel. */
+export const gallery: Photo[] = [
+  photos.grossesseDrapeBleu,
+  photos.mariesFontaine,
+  photos.beauteClairObscur,
+  photos.coupleRougeBlanc,
+  photos.preparatifsMarieeEntouree,
+  photos.portraitTenueRouge,
+  photos.anniversaire5Ans,
+  photos.mariesBaiser,
+  photos.portraitProStudio,
+  photos.grossesseVoileNoir,
+  photos.mariageAlliances,
+  photos.portraitNoirEtBlanc,
+  photos.beauteMaquillageMariee,
+  photos.mariesAlleeCeremonie,
+  photos.coupleBougies,
+  photos.anniversaireGlamour,
+  photos.marieeVoitureBouquet,
+  photos.grossesseDrapeBronze,
+  photos.matineeMarieeBallons,
+  photos.portraitProFauteuil,
+  photos.beauteRegard,
+  photos.mariageCivilSortie,
+  photos.coupleFleursRouges,
+  photos.anniversaireGarcon,
+  photos.grossesseRose,
+  photos.mariesAllianceJardin,
+  photos.portraitRobeDentelle,
+  photos.marieeDanseSoiree,
+  photos.coupleDentelle,
+  photos.beauteMaquillageSourire,
+  photos.marieeDemoisellesHonneur,
+  photos.grossesseCouple,
+  photos.evenementMomDad,
+  photos.mariesCeremonieJoie,
+  photos.grossesseChapeau,
+  photos.marieeOmbrelle,
+  photos.coupleOursRouge,
+  photos.preparatifsMarieeAmies,
+  photos.mariesMairie,
+  photos.grossesseStudio,
+  photos.matineeMarieeJournal,
+  photos.marieeCortegeTraditionnel,
+  photos.preparatifsDemoisellesSatin,
+  photos.marieeVoitureSourire,
+  photos.matineeMarieeLunettes,
+  photos.marieeCoffret,
+  photos.matineeMarieePanorama,
+  photos.marieeCortegeBlanc,
+];
+
+/** Catégories effectivement représentées (aucune catégorie vide n’est affichée). */
+export const availableCategories = (Object.keys(categoryLabels) as GalleryCategory[]).filter(
+  (c) => gallery.some((ph) => ph.category === c),
+);
+
+/** Diaporama de la section d’accueil. */
+export const heroSlides: { photo: Photo; label: string }[] = [
+  { photo: photos.coupleRougeBlanc, label: "Séance couple" },
+  { photo: photos.grossesseDrapeBleu, label: "Shooting grossesse" },
+  { photo: photos.mariesFontaine, label: "Mariage" },
+  { photo: photos.mariesAlleeCeremonie, label: "Cérémonie" },
+  { photo: photos.beauteClairObscur, label: "Portrait artistique" },
+  { photo: photos.matineeMarieePanorama, label: "Matinée de la mariée" },
+];
+
+/** Sélection pour le carrousel défilant. */
+export const carouselPhotos: Photo[] = [
+  photos.marieeVoitureBouquet,
+  photos.grossesseVoileNoir,
+  photos.coupleBougies,
+  photos.portraitTenueRouge,
+  photos.mariesBaiser,
+  photos.beauteMaquillageMariee,
+  photos.anniversaire5Ans,
+  photos.portraitNoirEtBlanc,
+  photos.grossesseDrapeBronze,
+  photos.marieeDemoisellesHonneur,
+  photos.portraitProStudio,
+  photos.coupleFleursRouges,
+];
