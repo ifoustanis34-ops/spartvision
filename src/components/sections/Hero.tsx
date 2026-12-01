@@ -78,7 +78,7 @@ export function Hero() {
     <section
       ref={root}
       aria-label="Présentation de SPART VISION"
-      className="grain relative h-[100svh] min-h-[560px] w-full overflow-hidden bg-ink"
+      className="grain relative min-h-[100svh] w-full overflow-hidden bg-ink"
     >
       {/* Diaporama */}
       <div className="absolute inset-0" aria-hidden>
@@ -123,7 +123,7 @@ export function Hero() {
       <div className="absolute inset-0 z-[3] bg-gradient-to-r from-ink/80 via-ink/20 to-transparent" aria-hidden />
 
       {/* Contenu */}
-      <div ref={content} className="container-x relative z-10 flex h-full flex-col justify-end pb-28 sm:pb-32 lg:justify-center lg:pb-28 lg:pt-36">
+      <div ref={content} className="container-x relative z-10 flex min-h-[100svh] flex-col justify-end pb-24 pt-28 sm:pb-32 sm:pt-32 lg:justify-center lg:pb-28 lg:pt-36">
         <div className="max-w-4xl">
           <p data-intro="eyebrow" className="eyebrow invisible flex items-center gap-3 text-paper/80">
             <span className="light-stroke" aria-hidden />
