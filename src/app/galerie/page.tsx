@@ -31,7 +31,7 @@ export default function GaleriePage() {
 
       <section aria-label="Toutes les photographies" className="bg-ink py-16 sm:py-24">
         <div className="container-x">
-          <MasonryGallery photos={gallery} />
+          <MasonryGallery photos={gallery} initial={16} step={16} />
           <div className="mt-16 flex flex-col items-center gap-6 text-center">
             <p className="display text-3xl text-paper sm:text-4xl">Envie d’une série à votre image ?</p>
             <Button href={quoteHref} size="lg">

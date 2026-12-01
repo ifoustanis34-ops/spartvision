@@ -24,7 +24,7 @@ export function GallerySection() {
       </Reveal>
 
       <div className="container-x mt-20 sm:mt-28">
-        <MasonryGallery photos={gallery} limit={12} />
+        <MasonryGallery photos={gallery} initial={12} step={12} />
         <Reveal className="mt-14 flex justify-center">
           <Button href="/galerie" size="lg">
             Découvrir toutes nos réalisations

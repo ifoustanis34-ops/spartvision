@@ -1,7 +1,7 @@
 /**
  * Prépare les ressources photographiques de SPART VISION pour le web.
  *
- * - Lit les originaux dans /image, /pro, /logo et /PDG (non modifiés).
+ * - Lit les originaux dans /image, /pro, /jeu, /logo et /PDG (non modifiés).
  * - Applique l'orientation EXIF, redimensionne (sans déformation) et compresse.
  * - Écrit les fichiers optimisés dans src/assets (importés statiquement par
  *   Next.js : dimensions connues => aucun décalage de mise en page, placeholder flou).
@@ -110,6 +110,18 @@ const PHOTOS = {
   "pro/IMG_4290.JPG.jpeg": "mode-tenue-orange",
   // Portraits
   "pro/IMG_3900.JPG.jpeg": "portrait-blazer-blanc",
+
+  // ——— Dossier /jeu (ajout du 01/12/2026) — IMG_0731 = doublon de image/IMG_0731 ———
+  "jeu/IMG_0727.JPG.jpeg": "maries-cortege-eclats-rire",
+  "jeu/IMG_0757.JPG.jpeg": "mariee-peignoir-plumes",
+  "jeu/IMG_0758.JPG.jpeg": "mariee-boucle-oreille-noir-blanc",
+  "jeu/IMG_0760.JPG.jpeg": "details-alliances-faire-part",
+  "jeu/IMG_0761.JPG.jpeg": "alliances-faire-part-gros-plan",
+  "jeu/IMG_0767.JPG.jpeg": "mariee-bouquet-roses-blanches",
+  "jeu/IMG_0602.JPG.jpeg": "portrait-streetwear-fond-bleu",
+  "jeu/IMG_1421.JPG.jpeg": "portrait-tenue-rouge-fond-rouge",
+  "jeu/IMG_4355.JPG.jpeg": "grossesse-silhouette-lumineuse",
+  "jeu/IMG_4477.JPG.jpeg": "evjf-groupe-canape",
 };
 
 function ensure(dir) {

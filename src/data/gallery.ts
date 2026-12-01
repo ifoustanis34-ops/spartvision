@@ -86,6 +86,18 @@ import modeCostumeBlancChapeau from "@/assets/photos/mode-costume-blanc-chapeau.
 import modeTenueOrange from "@/assets/photos/mode-tenue-orange.jpg";
 import portraitBlazerBlanc from "@/assets/photos/portrait-blazer-blanc.jpg";
 
+// Dossier /jeu
+import mariesCortegeEclatsRire from "@/assets/photos/maries-cortege-eclats-rire.jpg";
+import marieePeignoirPlumes from "@/assets/photos/mariee-peignoir-plumes.jpg";
+import marieeBoucleOreilleNoirBlanc from "@/assets/photos/mariee-boucle-oreille-noir-blanc.jpg";
+import detailsAlliancesFairePart from "@/assets/photos/details-alliances-faire-part.jpg";
+import alliancesFairePartGrosPlan from "@/assets/photos/alliances-faire-part-gros-plan.jpg";
+import marieeBouquetRosesBlanches from "@/assets/photos/mariee-bouquet-roses-blanches.jpg";
+import portraitStreetwearFondBleu from "@/assets/photos/portrait-streetwear-fond-bleu.jpg";
+import portraitTenueRougeFondRouge from "@/assets/photos/portrait-tenue-rouge-fond-rouge.jpg";
+import grossesseSilhouetteLumineuse from "@/assets/photos/grossesse-silhouette-lumineuse.jpg";
+import evjfGroupeCanape from "@/assets/photos/evjf-groupe-canape.jpg";
+
 export const categoryLabels: Record<GalleryCategory, string> = {
   mariages: "Mariages",
   portraits: "Portraits",
@@ -189,6 +201,17 @@ export const photos = {
   modeCostumeBlancChapeau: p("mode-costume-blanc-chapeau", modeCostumeBlancChapeau, "beaute", "Shooting mode en studio : tailleur blanc, chapeau noir et canne", "50% 30%"),
   modeTenueOrange: p("mode-tenue-orange", modeTenueOrange, "beaute", "Shooting mode : tenue orange et décor de plantes tropicales", "50% 30%"),
   portraitBlazerBlanc: p("portrait-blazer-blanc", portraitBlazerBlanc, "portraits", "Portrait en studio, blazer blanc et escarpins noirs", "50% 35%"),
+  // Dossier /jeu
+  mariesCortegeEclatsRire: p("maries-cortege-eclats-rire", mariesCortegeEclatsRire, "mariages", "Les mariés entourés de leur cortège dans un éclat de rire", "50% 35%"),
+  marieePeignoirPlumes: p("mariee-peignoir-plumes", marieePeignoirPlumes, "mariages", "La mariée en peignoir à plumes le matin du mariage", "50% 30%"),
+  marieeBoucleOreilleNoirBlanc: p("mariee-boucle-oreille-noir-blanc", marieeBoucleOreilleNoirBlanc, "mariages", "Détail en noir et blanc : la mariée ajuste sa boucle d’oreille", "50% 40%"),
+  detailsAlliancesFairePart: p("details-alliances-faire-part", detailsAlliancesFairePart, "mariages", "Détails du mariage : alliances, bague de fiançailles et faire-part", "45% 40%"),
+  alliancesFairePartGrosPlan: p("alliances-faire-part-gros-plan", alliancesFairePartGrosPlan, "mariages", "Gros plan sur les alliances posées sur le faire-part", "40% 40%"),
+  marieeBouquetRosesBlanches: p("mariee-bouquet-roses-blanches", marieeBouquetRosesBlanches, "mariages", "La mariée en robe de dentelle et voile, bouquet de roses blanches", "50% 35%"),
+  portraitStreetwearFondBleu: p("portrait-streetwear-fond-bleu", portraitStreetwearFondBleu, "portraits", "Portrait en studio, tenue streetwear sur fond bleu texturé", "50% 30%"),
+  portraitTenueRougeFondRouge: p("portrait-tenue-rouge-fond-rouge", portraitTenueRougeFondRouge, "portraits", "Portrait en studio, tenue traditionnelle rouge sur fond rouge", "50% 35%"),
+  grossesseSilhouetteLumineuse: p("grossesse-silhouette-lumineuse", grossesseSilhouetteLumineuse, "shooting", "Shooting grossesse : silhouette devant un disque lumineux", "50% 40%"),
+  evjfGroupeCanape: p("evjf-groupe-canape", evjfGroupeCanape, "evenements", "Enterrement de vie de jeune fille : la future mariée et ses amies sur le canapé", "50% 45%"),
 } satisfies Record<string, Photo>;
 
 /** Ordre d’affichage de la galerie : catégories entremêlées pour un rythme visuel. */
@@ -196,6 +219,7 @@ export const gallery: Photo[] = [
   photos.grossesseDrapeBleu,
   photos.coupleNdopBleuPied,
   photos.mariesFontaine,
+  photos.grossesseSilhouetteLumineuse,
   photos.modeCostumeBlancChapeau,
   photos.beauteClairObscur,
   photos.mariesBaiserTraditionnel,
@@ -203,6 +227,7 @@ export const gallery: Photo[] = [
   photos.grossesseCouronneDoree,
   photos.preparatifsMarieeEntouree,
   photos.marieeRobeTulleVoiture,
+  photos.marieeBouquetRosesBlanches,
   photos.portraitTenueRouge,
   photos.coupleUniformesBlancs,
   photos.anniversaire5Ans,
@@ -210,6 +235,7 @@ export const gallery: Photo[] = [
   photos.mariesBaiser,
   photos.evjfGroupePeignoirs,
   photos.portraitProStudio,
+  photos.portraitTenueRougeFondRouge,
   photos.couplePagneDoreAssis,
   photos.grossesseVoileNoir,
   photos.marieeTenueVerteTraditionnelle,
@@ -217,6 +243,7 @@ export const gallery: Photo[] = [
   photos.portraitBlazerBlanc,
   photos.portraitNoirEtBlanc,
   photos.garconsHonneurMarie,
+  photos.detailsAlliancesFairePart,
   photos.beauteMaquillageMariee,
   photos.mariageTraditionnelCoupleJardin,
   photos.mariesAlleeCeremonie,
@@ -224,6 +251,7 @@ export const gallery: Photo[] = [
   photos.coupleBougies,
   photos.coupleNdopBleuComplicite,
   photos.anniversaireGlamour,
+  photos.mariesCortegeEclatsRire,
   photos.mariesEchangeAlliancesTraditionnel,
   photos.marieeVoitureBouquet,
   photos.demoisellesHonneurCoffrets,
@@ -231,6 +259,7 @@ export const gallery: Photo[] = [
   photos.mariePreparatifsFenetre,
   photos.matineeMarieeBallons,
   photos.couplePagneDoreTendresse,
+  photos.portraitStreetwearFondBleu,
   photos.portraitProFauteuil,
   photos.marieeRobeTullePiscine,
   photos.beauteRegard,
@@ -238,6 +267,7 @@ export const gallery: Photo[] = [
   photos.mariageCivilSortie,
   photos.coupleNdopBleuAssis,
   photos.coupleFleursRouges,
+  photos.marieePeignoirPlumes,
   photos.mariesBenedictionTraditionnelle,
   photos.anniversaireGarcon,
   photos.garconsHonneurGroupe,
@@ -245,6 +275,7 @@ export const gallery: Photo[] = [
   photos.evjfGroupeLunettes,
   photos.mariesAllianceJardin,
   photos.coupleNdopBleuEnlaces,
+  photos.marieeBoucleOreilleNoirBlanc,
   photos.portraitRobeDentelle,
   photos.evjfGroupeCadeaux,
   photos.marieeDanseSoiree,
@@ -252,6 +283,7 @@ export const gallery: Photo[] = [
   photos.coupleDentelle,
   photos.evjfGroupeBallons,
   photos.beauteMaquillageSourire,
+  photos.evjfGroupeCanape,
   photos.marieeDemoisellesHonneur,
   photos.grossesseCouple,
   photos.evenementMomDad,
@@ -259,6 +291,7 @@ export const gallery: Photo[] = [
   photos.grossesseChapeau,
   photos.marieeOmbrelle,
   photos.coupleOursRouge,
+  photos.alliancesFairePartGrosPlan,
   photos.preparatifsMarieeAmies,
   photos.mariesMairie,
   photos.grossesseStudio,

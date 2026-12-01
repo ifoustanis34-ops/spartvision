@@ -10,5 +10,6 @@ next-env.d.ts
 # Le site utilise les copies optimisées de src/assets (générées par `npm run images`).
 /image/
 /pro/
+/jeu/
 /PDG/
 /spart/

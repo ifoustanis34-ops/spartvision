@@ -1,9 +1,9 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
-import { Plus } from "lucide-react";
+import { ChevronDown, Plus } from "lucide-react";
 import type { GalleryCategory, Photo } from "@/types";
 import { availableCategories, categoryLabels } from "@/data/gallery";
 import { cn } from "@/lib/utils";
@@ -11,18 +11,32 @@ import { ImageLightbox } from "@/components/ui/ImageLightbox";
 
 type Filter = "tout" | GalleryCategory;
 
-/** Galerie en grille Masonry, filtrable par catégorie, avec visionneuse. */
-export function MasonryGallery({ photos, limit }: { photos: Photo[]; limit?: number }) {
+type Props = {
+  photos: Photo[];
+  /** Nombre de photos affichées au départ (puis « Voir plus »). */
+  initial?: number;
+  /** Nombre de photos ajoutées à chaque clic sur « Voir plus ». */
+  step?: number;
+};
+
+/** Galerie en grille Masonry, filtrable par catégorie, avec « Voir plus » et visionneuse. */
+export function MasonryGallery({ photos, initial = 12, step = 12 }: Props) {
   const [filter, setFilter] = useState<Filter>("tout");
   const [index, setIndex] = useState<number | null>(null);
+  const [shown, setShown] = useState(initial);
+
+  // Changement de catégorie : on revient au premier palier.
+  useEffect(() => setShown(initial), [filter, initial]);
 
   // Seules les catégories réellement représentées sont proposées.
   const categories = availableCategories.filter((c) => photos.some((p) => p.category === c));
 
-  const visible = useMemo(() => {
-    const list = filter === "tout" ? photos : photos.filter((p) => p.category === filter);
-    return limit ? list.slice(0, limit) : list;
-  }, [photos, filter, limit]);
+  const filtered = useMemo(
+    () => (filter === "tout" ? photos : photos.filter((p) => p.category === filter)),
+    [photos, filter],
+  );
+  const visible = filtered.slice(0, shown);
+  const remaining = filtered.length - visible.length;
 
   const count = (f: Filter) => (f === "tout" ? photos.length : photos.filter((p) => p.category === f).length);
 
@@ -92,7 +106,23 @@ export function MasonryGallery({ photos, limit }: { photos: Photo[]; limit?: num
         </motion.ul>
       </AnimatePresence>
 
-      <ImageLightbox photos={visible} index={index} onIndexChange={setIndex} onClose={() => setIndex(null)} />
+      {remaining > 0 && (
+        <div className="mt-12 flex flex-col items-center gap-3">
+          <button
+            type="button"
+            onClick={() => setShown((n) => n + step)}
+            className="group inline-flex h-12 items-center gap-3 border border-paper/30 px-7 text-[0.72rem] font-bold uppercase tracking-[0.24em] text-paper transition-colors duration-500 hover:border-flame hover:bg-flame hover:text-ink"
+          >
+            Voir plus
+            <ChevronDown className="size-4 transition-transform duration-500 group-hover:translate-y-0.5" />
+          </button>
+          <p className="text-xs text-paper/45">
+            {visible.length} sur {filtered.length} photos
+          </p>
+        </div>
+      )}
+
+      <ImageLightbox photos={filtered} index={index} onIndexChange={setIndex} onClose={() => setIndex(null)} />
     </div>
   );
 }
