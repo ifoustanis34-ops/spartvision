@@ -123,8 +123,8 @@ export function Hero() {
       <div className="absolute inset-0 z-[3] bg-gradient-to-r from-ink/80 via-ink/20 to-transparent" aria-hidden />
 
       {/* Contenu */}
-      <div ref={content} className="container-x relative z-10 flex h-full flex-col justify-end pb-28 sm:pb-32 lg:justify-center lg:pb-12">
-        <div className="max-w-4xl lg:pt-16">
+      <div ref={content} className="container-x relative z-10 flex h-full flex-col justify-end pb-28 sm:pb-32 lg:justify-center lg:pb-28 lg:pt-36">
+        <div className="max-w-4xl">
           <p data-intro="eyebrow" className="eyebrow invisible flex items-center gap-3 text-paper/80">
             <span className="light-stroke" aria-hidden />
             <span>
@@ -133,7 +133,7 @@ export function Hero() {
             </span>
           </p>
 
-          <h1 data-intro="title" className="display invisible mt-6 text-[2.7rem] leading-[0.98] text-paper xs:text-5xl sm:mt-8 sm:text-7xl lg:text-[5.6rem] 2xl:text-[6.4rem]">
+          <h1 data-intro="title" className="display invisible mt-6 text-[2.7rem] leading-[0.98] text-paper xs:text-5xl sm:mt-8 sm:text-7xl lg:text-[clamp(3.4rem,9.5vh,5.6rem)] 2xl:text-[clamp(3.4rem,10.5vh,6.4rem)]">
             <span data-line className="block overflow-hidden pb-[0.08em]">
               <span className="block">Nous capturons l’instant.</span>
             </span>

@@ -2,7 +2,6 @@ import Image from "next/image";
 import { ceo } from "@/data/site";
 import { Logo } from "@/components/ui/Logo";
 import { Reveal } from "@/components/motion/Reveal";
-import { Parallax } from "@/components/motion/Parallax";
 
 /**
  * Mot du Directeur Général.
@@ -29,18 +28,19 @@ export function CEOSection() {
         <Reveal y={40} className="mx-auto w-full max-w-md lg:col-span-5 lg:max-w-none">
           {/* Cadre : la photo est centrée avec une marge égale sur les quatre côtés */}
           <figure className="relative border border-flame/60 bg-ink/40 p-3 shadow-[0_40px_80px_-30px_rgba(0,0,0,0.85)] sm:p-4">
-            <div className="relative aspect-[4/5] overflow-hidden bg-ink ring-1 ring-inset ring-paper/10">
+            <div
+              className="relative overflow-hidden bg-ink ring-1 ring-inset ring-paper/10"
+              style={{ aspectRatio: ceo.photo ? `${ceo.photo.width} / ${ceo.photo.height}` : "4 / 5" }}
+            >
               {ceo.photo ? (
-                <Parallax amount={6} className="absolute inset-0">
-                  <Image
-                    src={ceo.photo}
-                    alt={`${ceo.name ?? "Le Directeur Général"}, ${ceo.role}`}
-                    fill
-                    sizes="(max-width: 1024px) 90vw, 40vw"
-                    placeholder="blur"
-                    className="object-cover object-[50%_18%]"
-                  />
-                </Parallax>
+                <Image
+                  src={ceo.photo}
+                  alt={`${ceo.name ?? "Le Directeur Général"}, ${ceo.role}`}
+                  fill
+                  sizes="(max-width: 1024px) 90vw, 40vw"
+                  placeholder="blur"
+                  className="object-cover"
+                />
               ) : (
                 <div className="absolute inset-0 flex flex-col items-center justify-center gap-8 bg-[radial-gradient(circle_at_50%_40%,#1c0000,#000_70%)] p-10">
                   <Logo variant="full" className="w-[78%]" />
