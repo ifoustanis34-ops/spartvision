@@ -33,7 +33,7 @@ au fichier d’origine ; formes, couleurs et proportions sont inchangées.
 | Élément | Où | Statut |
 |---|---|---|
 | Réseaux sociaux | `src/data/site.ts` (`socials`) | aucun lien officiel fourni, donc masqués |
-| Domaine | `NEXT_PUBLIC_SITE_URL` | requis pour le sitemap, Open Graph et les données structurées |
+| Domaine | `NEXT_PUBLIC_SITE_URL` | https://spart-vision.com (valeur par défaut) |
 | Copie e-mail des devis | voir « Formulaire de devis » | facultatif, non configuré |
 
 ## Formulaire de devis

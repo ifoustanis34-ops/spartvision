@@ -13,7 +13,7 @@ export const site = {
   signature: "L’art de capturer l’instant et d’immortaliser l’émotion.",
   description:
     "Studio photo à Douala : photographe professionnel pour mariages, shootings, portraits, événements et production audiovisuelle au Cameroun.",
-  url: (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/$/, ""),
+  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://spart-vision.com").replace(/\/$/, ""),
   locale: "fr_CM",
 
   email: "contact.spartvision@gmail.com",

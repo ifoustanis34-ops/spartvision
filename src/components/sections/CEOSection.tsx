@@ -48,9 +48,14 @@ export function CEOSection() {
               )}
             </div>
             {/* Légende sous la photo (dans le cadre) : ne masque aucune partie du portrait */}
-            <figcaption className="mt-3 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 bg-flame px-5 py-3 text-ink sm:mt-4">
-              <span className="font-serif text-xl font-semibold leading-tight">{ceo.name ?? "Le Directeur Général"}</span>
-              <span className="eyebrow !text-[0.6rem] !tracking-[0.2em]">{ceo.role}</span>
+            <figcaption className="flex items-center gap-4 px-1 pb-1 pt-5 sm:pt-6">
+              <span className="light-stroke !h-1 !w-7 shrink-0" aria-hidden />
+              <span className="min-w-0">
+                <span className="block font-serif text-2xl leading-tight text-paper sm:text-[1.7rem]">
+                  {ceo.name ?? "Le Directeur Général"}
+                </span>
+                <span className="eyebrow mt-1.5 block !text-[0.58rem] !tracking-[0.22em] text-flame">{ceo.role}</span>
+              </span>
             </figcaption>
           </figure>
         </Reveal>
