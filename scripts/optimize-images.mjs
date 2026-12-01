@@ -1,7 +1,7 @@
 /**
  * Prépare les ressources photographiques de SPART VISION pour le web.
  *
- * - Lit les originaux dans /image, /pro, /jeu, /logo et /PDG (non modifiés).
+ * - Lit les originaux dans /image, /pro, /jeu, /roi, /logo et /PDG (non modifiés).
  * - Applique l'orientation EXIF, redimensionne (sans déformation) et compresse.
  * - Écrit les fichiers optimisés dans src/assets (importés statiquement par
  *   Next.js : dimensions connues => aucun décalage de mise en page, placeholder flou).
@@ -122,6 +122,15 @@ const PHOTOS = {
   "jeu/IMG_1421.JPG.jpeg": "portrait-tenue-rouge-fond-rouge",
   "jeu/IMG_4355.JPG.jpeg": "grossesse-silhouette-lumineuse",
   "jeu/IMG_4477.JPG.jpeg": "evjf-groupe-canape",
+
+  // ——— Dossier /roi (ajout du 01/12/2026) : diaporama de l’accueil ———
+  // Non retenues : montages 5041-5045, quasi-doublons 5048 et 5054, copies « (1) ».
+  "roi/IMG_5040.PNG": "matinee-mariee-amies-lit",
+  "roi/IMG_5047.PNG": "future-mariee-bouquet-masque",
+  "roi/IMG_5049.PNG": "future-mariee-roses-jaunes-bouquet",
+  "roi/IMG_5050.PNG": "future-mariee-roses-jaunes-sourire",
+  "roi/IMG_5051.PNG": "future-mariee-robe-blanche-pied",
+  "roi/IMG_5053.PNG": "future-mariee-couloir",
 };
 
 function ensure(dir) {

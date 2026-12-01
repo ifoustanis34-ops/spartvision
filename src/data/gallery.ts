@@ -98,6 +98,14 @@ import portraitTenueRougeFondRouge from "@/assets/photos/portrait-tenue-rouge-fo
 import grossesseSilhouetteLumineuse from "@/assets/photos/grossesse-silhouette-lumineuse.jpg";
 import evjfGroupeCanape from "@/assets/photos/evjf-groupe-canape.jpg";
 
+// Dossier /roi (diaporama de l’accueil)
+import matineeMarieeAmiesLit from "@/assets/photos/matinee-mariee-amies-lit.jpg";
+import futureMarieeBouquetMasque from "@/assets/photos/future-mariee-bouquet-masque.jpg";
+import futureMarieeRosesJaunesBouquet from "@/assets/photos/future-mariee-roses-jaunes-bouquet.jpg";
+import futureMarieeRosesJaunesSourire from "@/assets/photos/future-mariee-roses-jaunes-sourire.jpg";
+import futureMarieeRobeBlanchePied from "@/assets/photos/future-mariee-robe-blanche-pied.jpg";
+import futureMarieeCouloir from "@/assets/photos/future-mariee-couloir.jpg";
+
 export const categoryLabels: Record<GalleryCategory, string> = {
   mariages: "Mariages",
   portraits: "Portraits",
@@ -212,6 +220,13 @@ export const photos = {
   portraitTenueRougeFondRouge: p("portrait-tenue-rouge-fond-rouge", portraitTenueRougeFondRouge, "portraits", "Portrait en studio, tenue traditionnelle rouge sur fond rouge", "50% 35%"),
   grossesseSilhouetteLumineuse: p("grossesse-silhouette-lumineuse", grossesseSilhouetteLumineuse, "shooting", "Shooting grossesse : silhouette devant un disque lumineux", "50% 40%"),
   evjfGroupeCanape: p("evjf-groupe-canape", evjfGroupeCanape, "evenements", "Enterrement de vie de jeune fille : la future mariée et ses amies sur le canapé", "50% 45%"),
+  // Dossier /roi (diaporama de l’accueil)
+  matineeMarieeAmiesLit: p("matinee-mariee-amies-lit", matineeMarieeAmiesLit, "mariages", "La future mariée en peignoir blanc entourée de ses amies en satin rose", "50% 30%"),
+  futureMarieeBouquetMasque: p("future-mariee-bouquet-masque", futureMarieeBouquetMasque, "evenements", "Future mariée au masque de dentelle, bouquet de roses roses devant un mur de fleurs", "50% 6%"),
+  futureMarieeRosesJaunesBouquet: p("future-mariee-roses-jaunes-bouquet", futureMarieeRosesJaunesBouquet, "evenements", "Future mariée masquée avec son bouquet devant un mur de roses jaunes", "50% 12%"),
+  futureMarieeRosesJaunesSourire: p("future-mariee-roses-jaunes-sourire", futureMarieeRosesJaunesSourire, "evenements", "Future mariée souriante en robe blanche devant un mur de roses jaunes et blanches", "50% 12%"),
+  futureMarieeRobeBlanchePied: p("future-mariee-robe-blanche-pied", futureMarieeRobeBlanchePied, "evenements", "Future mariée en robe blanche courte, portrait en pied devant un mur de fleurs", "50% 14%"),
+  futureMarieeCouloir: p("future-mariee-couloir", futureMarieeCouloir, "evenements", "Future mariée en robe blanche dans un couloir blanc fleuri", "50% 22%"),
 } satisfies Record<string, Photo>;
 
 /** Ordre d’affichage de la galerie : catégories entremêlées pour un rythme visuel. */
@@ -313,11 +328,17 @@ export const availableCategories = (Object.keys(categoryLabels) as GalleryCatego
 /** Diaporama de la section d’accueil. */
 export const heroSlides: { photo: Photo; label: string }[] = [
   { photo: photos.coupleRougeBlanc, label: "Séance couple" },
+  { photo: photos.matineeMarieeAmiesLit, label: "Matinée de la mariée" },
   { photo: photos.grossesseDrapeBleu, label: "Shooting grossesse" },
+  { photo: photos.futureMarieeBouquetMasque, label: "Future mariée" },
   { photo: photos.mariesFontaine, label: "Mariage" },
+  { photo: photos.futureMarieeRosesJaunesBouquet, label: "Bride to be" },
   { photo: photos.mariesAlleeCeremonie, label: "Cérémonie" },
+  { photo: photos.futureMarieeRosesJaunesSourire, label: "Shooting future mariée" },
   { photo: photos.beauteClairObscur, label: "Portrait artistique" },
+  { photo: photos.futureMarieeRobeBlanchePied, label: "Portrait en pied" },
   { photo: photos.matineeMarieePanorama, label: "Matinée de la mariée" },
+  { photo: photos.futureMarieeCouloir, label: "Mise en scène" },
 ];
 
 /** Sélection pour le carrousel défilant. */

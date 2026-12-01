@@ -171,7 +171,7 @@ export function Hero() {
               {pad(heroSlides.length)}
               <span className="ml-3 hidden text-paper/50 sm:inline">{slide.label}</span>
             </p>
-            <div className="flex gap-1.5">
+            <div className="flex gap-1 sm:gap-1.5">
               {heroSlides.map((s, i) => (
                 <button
                   key={s.photo.id}
@@ -182,7 +182,7 @@ export function Hero() {
                   }}
                   aria-label={`Afficher la photo ${i + 1} : ${s.label}`}
                   aria-current={i === current}
-                  className="group relative flex h-8 w-5 items-center sm:w-10"
+                  className="group relative flex h-8 w-3 items-center sm:w-7"
                 >
                   <span className="relative block h-[2px] w-full overflow-hidden bg-paper/25">
                     <span
