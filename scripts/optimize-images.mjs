@@ -173,19 +173,25 @@ async function logo() {
   ensure(path.join(OUT, "brand"));
   const input = path.join(dir, file);
 
-  // Le logo n’est ni redessiné ni recoloré : on retire seulement la marge noire vide.
+  // Le logo n’est ni redessiné ni recoloré : on retire seulement la marge vide.
   // « logo-alpha » = marque seule (en-tête) ; « logo-full-alpha » = avec la ligne
   // de contact (pied de page).
-  // Versions à fond transparent, obtenues mathématiquement (« unscreen ») :
-  //     alpha = luminosité max, couleur = couleur / alpha. Superposées sur du noir,
-  //     elles sont identiques au pixel près au logo original.
+  const { hasAlpha } = await sharp(input).metadata();
   for (const [name, h] of [["logo-alpha.png", 640], ["logo-full-alpha.png", 770]]) {
-    const { data, info } = await sharp(input)
+    const crop = sharp(input)
       .extract({ left: 660, top: 820, width: 2310, height: h })
-      .resize({ width: name.startsWith("logo-full") ? 1200 : 900 })
-      .removeAlpha()
-      .raw()
-      .toBuffer({ resolveWithObject: true });
+      .resize({ width: name.startsWith("logo-full") ? 1200 : 900 });
+
+    if (hasAlpha) {
+      // Logo fourni avec fond transparent (PNG) : utilisé tel quel.
+      await crop.png({ compressionLevel: 9 }).toFile(path.join(OUT, "brand", name));
+      continue;
+    }
+
+    // Logo sur fond noir (JPG) : transparence obtenue mathématiquement (« unscreen ») :
+    // alpha = luminosité max, couleur = couleur / alpha. Superposé sur du noir,
+    // le résultat est identique au pixel près au logo original.
+    const { data, info } = await crop.removeAlpha().raw().toBuffer({ resolveWithObject: true });
     const out = Buffer.alloc(info.width * info.height * 4);
     for (let i = 0, j = 0; i < data.length; i += 3, j += 4) {
       const r = data[i], g = data[i + 1], b = data[i + 2];
@@ -204,6 +210,7 @@ async function logo() {
   const mark = await sharp(input)
     .extract({ left: 660, top: 820, width: 2310, height: 640 })
     .resize({ width: 480 })
+    .png()
     .toBuffer();
   await sharp({ create: { width: 512, height: 512, channels: 3, background: "#000" } })
     .composite([{ input: mark, gravity: "centre" }])
